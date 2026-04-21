@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "",
+    "address": {
+      "street": "123 Maple St",
+      "city": "Springfield",
+      "state": "IL",
+      "zip": "62704"
+    },
+    "phone": "555-0101"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "",
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Riverside",
+      "state": "CA",
+      "zip": "92501"
+    },
+    "phone": "555-0102"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "",
+    "address": {
+      "street": "789 Pine Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "73301"
+    },
+    "phone": "555-0103"
+  },
+  {
+    "id": 4,
+    "name": "Diana Prince",
+    "email": "",
+    "address": {
+      "street": "321 Cedar Ln",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98101"
+    },
+    "phone": "555-0104"
+  },
+  {
+    "id": 5,
+    "name": "Edward Norton",
+    "email": "",
+    "address": {
+      "street": "654 Elm St",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80201"
+    },
+    "phone": "555-0105"
+  },
+  {
+    "id": 6,
+    "name": "Fiona Gallagher",
+    "email": "",
+    "address": {
+      "street": "987 Birch Dr",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60601"
+    },
+    "phone": "555-0106"
+  },
+  {
+    "id": 7,
+    "name": "George Miller",
+    "email": "",
+    "address": {
+      "street": "159 Walnut Ct",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33101"
+    },
+    "phone": "555-0107"
+  },
+  {
+    "id": 8,
+    "name": "Hannah Abbott",
+    "email": "",
+    "address": {
+      "street": "753 Cherry Blvd",
+      "city": "Boston",
+      "state": "MA",
+      "zip": "02108"
+    },
+    "phone": "555-0108"
+  },
+  {
+    "id": 9,
+    "name": "Ian Wright",
+    "email": "",
+    "address": {
+      "street": "852 Spruce Way",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30301"
+    },
+    "phone": "555-0109"
+  },
+  {
+    "id": 10,
+    "name": "Julia Roberts",
+    "email": "",
+    "address": {
+      "street": "951 Poplar Pl",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85001"
+    },
+    "phone": "555-0110"
+  },
+  {
+    "id": 11,
+    "name": "sadasdads",
+    "email": "dlaksjdaskd@sdadlkjasdl.com",
+    "address": {
+      "street": "sadasd",
+      "city": "sadasd",
+      "state": "sadasd",
+      "zip": "asdads"
+    },
+    "phone": "sadasd"
+  },
+  {
+    "id": 12,
+    "name": "Rafael da Silva Bitencourt",
+    "email": "rafaelsbiten@hotmail.com",
+    "phone": "11986292653",
+    "address": {
+      "street": "Rua Bom Pastor, 2684",
+      "city": "São Paulo",
+      "state": "SP",
+      "zip": "04203-003"
+    }
+  }
+]
